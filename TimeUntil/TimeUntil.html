@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="TimeUntil.css">
+    <link rel="manifest" href="Manifest.JSON" >
+</head>
+<body>
+
+    <header>
+        <h1 id="t1">TimeUntil</h1>
+        <span class="dots"></span>
+        <button type="button" class="add-btn">+</button>
+    </header>
+
+    <section>
+        <h1 id="t2">UNTIL</h1>
+        <div class="event-name"></div>
+        <div class="date"></div>
+        <div class="days-label"></div>
+
+
+        <div class="card-container">
+            <div class="card">
+                <div class="hours"></div>
+                <h3>HOURS</h3>
+            </div>
+            <div class="card">
+                <div class="minutes"></div>
+                <h3>MIN</h3>
+            </div>
+            <div class="card">
+                <div class="seconds"></div>
+                <h3>SEC</h3>
+            </div>
+        </div>
+
+
+    </section>
+
+    <footer>
+        <h4>Swipe for more</h4>
+        <button type="button" class="delete-btn">Delete</button>
+    </footer>
+
+<div id="addModal" class="modal">
+  <form id="addForm" class="modal-box">
+    <div class="sheet-handle"></div>
+    <h3>New Countdown</h3>
+
+    <label class="field">
+      <span>Event Name</span>
+      <input type="text" id="eventTitleInput" placeholder="e.g. Turning 18" required />
+    </label>
+
+    <label class="field">
+      <span>Target Date &amp; Time</span>
+      <input type="datetime-local" id="eventDateInput" required />
+    </label>
+
+    <div class="field">
+      <span>Theme</span>
+      <div class="theme-row">
+        <button type="button" class="theme-btn active" data-theme="navy" aria-label="Navy"></button>
+        <button type="button" class="theme-btn" data-theme="ice" aria-label="Ice Blue"></button>
+        <button type="button" class="theme-btn" data-theme="sunset" aria-label="Sunset"></button>
+        <button type="button" class="theme-btn" data-theme="obsidian" aria-label="Obsidian"></button>
+      </div>
+    </div>
+
+    <div class="modal-actions">
+      <button type="button" id="cancelModalBtn">Cancel</button>
+      <button type="submit">Save</button>
+    </div>
+  </form>
+</div>
+    <script src="script.js"></script>
+</body>
+</html>

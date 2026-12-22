@@ -1,0 +1,9 @@
+{
+  "name": "TimeUntil",
+  "short_name": "TimeUntil",
+  "start_url": "./TimeUntil.html",
+  "display": "standalone",
+  "background_color": "#07080d",
+  "theme_color": "#14172b",
+  "icons": []
+}
